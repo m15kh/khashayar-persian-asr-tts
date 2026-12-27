@@ -1,0 +1,22 @@
+# Ignore everything, then allow only code and the download log.
+# Audio, subtitles, transcripts and dataset files stay out of git.
+/*
+!/.gitignore
+!/README.md
+!/main.py
+!/upload_to_hf.py
+
+!/_build/
+/_build/*
+!/_build/scripts/
+
+# the log of downloaded and failed videos
+!/tts_data/
+/tts_data/*
+!/tts_data/state.json
+!/tts_data/metadata.csv
+!/tts_data/failed.csv
+
+__pycache__/
+*.pyc
+.env
