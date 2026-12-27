@@ -4,6 +4,8 @@
 
 This code downloads long Persian videos and turns them into a clean speech dataset: short audio clips with matching text, for speech recognition (ASR) and text to speech (TTS).
 
+🤗 **Dataset on Hugging Face:** [m15kh/KhashayarTalks-Persian-Speech](https://huggingface.co/datasets/m15kh/KhashayarTalks-Persian-Speech) (private for now)
+
 **This repository has only the code and the download log.** The audio and transcripts are not included.
 
 ## Result
